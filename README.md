@@ -19,5 +19,5 @@ Source code: [github.com/Taufik273/Expense-Tracker](https://github.com/Taufik273
 ### Links
 
 - Portfolio: [taufik273.github.io](https://taufik273.github.io/)
-- CV: [English](cv-ahmad-taufik.pdf) · [Bahasa Indonesia](cv-ahmad-taufik-id.pdf)
+- CV: [English](https://github.com/Taufik273/cv/blob/main/cv-ahmad-taufik.pdf) · [Bahasa Indonesia](https://github.com/Taufik273/cv/blob/main/cv-ahmad-taufik-id.pdf)
 - Email: ahmadtaufik273.at@gmail.com
